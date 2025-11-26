@@ -1,0 +1,11 @@
+time_iso,event_type,details_json
+2025-10-21T15:37:27.487068,blacklist_check,"{""input"": {""surname"": ""Иванов"", ""name"": ""Николай"", ""patronym"": ""Иванович"", ""birth"": ""01.01.1990""}, ""result"": ""yes""}"
+2025-10-21T15:37:27.500257,blacklist_check,"{""input"": {""surname"": ""Иванов"", ""name"": ""Иван"", ""patronym"": ""Иванович"", ""birth"": ""22.03.1989""}, ""result"": ""yes""}"
+2025-10-21T15:37:27.512173,blacklist_check,"{""input"": {""surname"": ""Светлый"", ""name"": ""Михаил"", ""patronym"": ""Викторович"", ""birth"": ""13.02.1992""}, ""result"": ""yes""}"
+2025-10-21T15:37:27.525247,blacklist_check,"{""input"": {""surname"": ""Петровр"", ""name"": ""Петр"", ""patronym"": ""Петрович"", ""birth"": ""07.08.1985""}, ""result"": ""similar"", ""matches"": [""Петров Петр Петрович""]}"
+2025-10-21T15:37:32.540170,blacklist_check,"{""input"": {""surname"": ""1"", ""name"": ""Светлан"", ""patronym"": ""Алексеевн"", ""birth"": ""19.11.1985""}, ""result"": ""similar"", ""matches"": [""1 Светлана Алексеевна""]}"
+2025-10-21T15:37:32.557813,blacklist_check,"{""input"": {""surname"": ""иванов"", ""name"": ""иван"", ""patronym"": ""иванович"", ""birth"": ""22.03.1989""}, ""result"": ""yes""}"
+2025-10-21T15:37:32.581702,blacklist_check,"{""input"": {""surname"": ""Темный"", ""name"": ""Евгений"", ""patronym"": ""Семенович"", ""birth"": ""13.02.1992""}, ""result"": ""no""}"
+2025-10-21T15:37:32.597924,blacklist_check,"{""input"": {""surname"": ""Кузнецов"", ""name"": ""Петр"", ""patronym"": ""Александрович"", ""birth"": ""01.01.2000""}, ""result"": ""no""}"
+2025-10-21T15:40:40.845339,flip_vertical,"{""height"": 768, ""width"": 1024}"
+2025-10-21T16:56:31.430310,flip_vertical,"{""height"": 768, ""width"": 1024}"

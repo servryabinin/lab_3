@@ -1,0 +1,12 @@
+Time: 2025-10-21T12:25:12.943724 | Type event: ping                 | Duration: 0.0209, info: {'args': ()}
+Time: 2025-10-21T12:25:12.991256 | Type event: now                  | Duration: 0.0118, info: {'args': ()}
+Time: 2025-10-21T12:25:13.015384 | Type event: type                 | Duration: 0.0106, info: {'args': (2,)}
+Time: 2025-10-21T12:25:13.042023 | Type event: type                 | Duration: 0.0119, info: {'args': (2.0,)}
+Time: 2025-10-21T12:25:13.081648 | Type event: type                 | Duration: 0.0159, info: {'args': ('My string',)}
+Time: 2025-10-21T12:25:13.097324 | Type event: too_many_requests    | Duration: None, info: {'args': ('My string',)}
+Time: 2025-10-21T12:25:18.102831 | Type event: type                 | Duration: 0.002, info: {'args': ('My string',)}
+Time: 2025-10-21T12:25:18.112862 | Type event: type                 | Duration: 0.0059, info: {'args': ([1, 2, 3],)}
+Time: 2025-10-21T12:25:18.117205 | Type event: type                 | Duration: 0.0017, info: {'args': (['one', 'two', 'three'],)}
+Time: 2025-10-21T12:25:18.121125 | Type event: type                 | Duration: 0.0015, info: {'args': ([1, 2, '3'],)}
+Time: 2025-10-21T12:25:18.124909 | Type event: sum                  | Duration: 0.0014, info: {'args': (2, 3)}
+Time: 2025-10-21T12:25:18.128979 | Type event: pow                  | Duration: 0.0018, info: {'args': (2, 3)}

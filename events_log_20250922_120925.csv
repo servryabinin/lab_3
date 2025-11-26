@@ -1,0 +1,2 @@
+time_iso,event_type,details_json
+2025-09-22T12:08:37.799063,binarization_cloudiness,"{""height"": 780, ""width"": 780, ""threshold"": 128, ""percent_white"": 1.1819526627218935}"
